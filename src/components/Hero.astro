@@ -1,0 +1,17 @@
+---
+import { CONTENT, buildWaLink } from "../i18n/content";
+const hero = CONTENT.en.hero;
+const wa = buildWaLink(CONTENT.en.whatsappMsg);
+---
+
+<header id="top" class="hero">
+  <h1 class="hero-title">
+    <span class="text-white" data-i18n="hero.line1">{hero.line1}</span><br />
+    <span class="text-green" data-i18n="hero.line2">{hero.line2}</span>
+  </h1>
+  <p class="hero-sub" data-i18n="hero.sub">{hero.sub}</p>
+  <a href={wa} target="_blank" rel="noopener" class="btn" data-wa>
+    <span data-i18n="hero.cta">{hero.cta}</span>
+    <span class="btn-arrow">→</span>
+  </a>
+</header>

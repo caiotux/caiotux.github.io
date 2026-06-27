@@ -1,0 +1,19 @@
+---
+import { CONTENT } from "../i18n/content";
+const { lifecycle, stageList } = CONTENT.en;
+---
+
+<section class="lifecycle">
+  <div class="lifecycle-label" data-i18n="lifecycle.label">{lifecycle.label}</div>
+  <div class="lifecycle-grid">
+    {
+      stageList.map((stage, i) => (
+        <div class="lifecycle-card">
+          <div class="lifecycle-num">{stage.num}</div>
+          <div class="lifecycle-title" data-i18n={`stageList.${i}.title`}>{stage.title}</div>
+          <div class="lifecycle-desc" data-i18n={`stageList.${i}.desc`}>{stage.desc}</div>
+        </div>
+      ))
+    }
+  </div>
+</section>

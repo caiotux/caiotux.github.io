@@ -1,0 +1,20 @@
+---
+import { CONTENT } from "../i18n/content";
+const nav = CONTENT.en.nav;
+---
+
+<nav class="nav">
+  <a href="#top" class="nav-brand" aria-label="Início">
+    <span class="nav-brand-dot"></span>
+  </a>
+  <div class="nav-links">
+    <a href="#about" class="nav-link" data-i18n="nav.about">{nav.about}</a>
+    <a href="#services" class="nav-link" data-i18n="nav.services">{nav.services}</a>
+    <a href="#stack" class="nav-link" data-i18n="nav.stack">{nav.stack}</a>
+    <a href="#contact" class="nav-link" data-i18n="nav.contact">{nav.contact}</a>
+    <div class="lang">
+      <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+      <button type="button" class="lang-btn" data-lang="pt">PT</button>
+    </div>
+  </div>
+</nav>

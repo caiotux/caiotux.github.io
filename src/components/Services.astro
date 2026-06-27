@@ -1,0 +1,20 @@
+---
+import { CONTENT } from "../i18n/content";
+const { services, serviceList } = CONTENT.en;
+---
+
+<section id="services" class="section section-bordered">
+  <div class="eyebrow" data-i18n="services.label">{services.label}</div>
+  <h2 class="section-title section-title-mb" data-i18n="services.title">{services.title}</h2>
+  <div class="services-grid">
+    {
+      serviceList.map((svc, i) => (
+        <div class="service-card">
+          <div class="service-num">{svc.num}</div>
+          <h3 class="service-title" data-i18n={`serviceList.${i}.title`}>{svc.title}</h3>
+          <p class="service-desc" data-i18n={`serviceList.${i}.desc`}>{svc.desc}</p>
+        </div>
+      ))
+    }
+  </div>
+</section>

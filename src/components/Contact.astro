@@ -1,0 +1,17 @@
+---
+import { CONTENT, buildWaLink } from "../i18n/content";
+const contact = CONTENT.en.contact;
+const wa = buildWaLink(CONTENT.en.whatsappMsg);
+---
+
+<section id="contact" class="contact">
+  <h2 class="contact-title">
+    <span class="text-white" data-i18n="contact.line1">{contact.line1}</span><br />
+    <span class="text-green" data-i18n="contact.line2">{contact.line2}</span>
+  </h2>
+  <p class="contact-sub" data-i18n="contact.sub">{contact.sub}</p>
+  <a href={wa} target="_blank" rel="noopener" class="btn btn-lg" data-wa>
+    <span class="dot-sm"></span>
+    <span data-i18n="contact.cta">{contact.cta}</span>
+  </a>
+</section>

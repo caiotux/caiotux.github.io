@@ -1,0 +1,21 @@
+---
+import { CONTENT, STACK } from "../i18n/content";
+const stack = CONTENT.en.stack;
+---
+
+<section id="stack" class="section section-bordered">
+  <div class="eyebrow" data-i18n="stack.label">{stack.label}</div>
+  <h2 class="section-title section-title-mb" data-i18n="stack.title">{stack.title}</h2>
+  <div class="stack-grid">
+    {
+      STACK.map((cat) => (
+        <div>
+          <div class="stack-group-title">{cat.group}</div>
+          <div class="stack-items">
+            {cat.items.map((tool) => <span class="stack-item">{tool}</span>)}
+          </div>
+        </div>
+      ))
+    }
+  </div>
+</section>
